@@ -1,0 +1,6 @@
+{
+  "name": "Indoor Golf Venture",
+  "description": "Indoor Golf Simulator, Professional Golf Coaching by Coach Dan Cruz, and Pasabuy Japan Golf Equipment Sourcing in General Trias, Cavite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
